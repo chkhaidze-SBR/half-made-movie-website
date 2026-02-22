@@ -1,0 +1,151 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    max-width: 1400px;
+    margin: 0 auto;
+
+    border: 1px solid #228EE5;
+    border-radius: 20px;
+
+    padding: 16px 32px;
+    background-color: #228EE5 backdrop-filter blur (10px);
+}
+
+ul {
+    display: flex;
+    gap: 2rem;
+}
+
+.dark {
+    background-color: #222;
+    color: #eee;
+}
+
+button {
+    cursor: pointer;
+    background: none;
+    border: none;
+}
+
+li {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.dark a {
+    color: white;
+}
+
+.swiper {
+      width: 240px;
+      height: 320px;
+      margin-right: 170px !important;
+      margin-top: 150px !important;
+    }
+
+    .swiper-slide {
+      margin-left: 10px;
+      display: flex;
+      align-items: end;
+      justify-content: end;
+      border-radius: 18px;
+      font-size: 22px;
+      font-weight: bold;
+      color: #fff;
+    }
+
+    .swiper-slide:nth-child(1n) {
+      background-color: rgb(206, 17, 17);
+    }
+
+    .swiper-slide:nth-child(2n) {
+      background-color: rgb(0, 140, 255);
+    }
+
+    .swiper-slide:nth-child(3n) {
+      background-color: rgb(10, 184, 111);
+    }
+
+    .swiper-slide:nth-child(4n) {
+      background-color: rgb(211, 122, 7);
+    }
+
+    .swiper-slide:nth-child(5n) {
+      background-color: rgb(118, 163, 12);
+    }
+
+    .swiper-slide:nth-child(6n) {
+      background-color: rgb(180, 10, 47);
+    }
+
+    .swiper-slide:nth-child(7n) {
+      background-color: rgb(35, 99, 19);
+    }
+
+    .swiper-slide:nth-child(8n) {
+      background-color: rgb(0, 68, 255);
+    }
+
+    .swiper-slide:nth-child(9n) {
+      background-color: rgb(218, 12, 218);
+    }
+
+    .swiper-slide:nth-child(10n) {
+      background-color: rgb(54, 94, 77);
+    } 
+    
+    
+#scarymovie{
+     width: 240px;
+     height: 320px;
+}
+
+#minecraft{
+  width: 240px;
+  height: 320px;
+}
+
+#dora{
+  width: 240px;
+  height: 320px;
+}
+
+#dora{
+  width: 240px;
+  height: 320px;
+}
+
+#iron{
+  width: 240px;
+  height: 320px;
+}
+
+#adamdriver{
+  width: 240px;
+  height: 320px;
+}
+
+#theshadow{
+  width: 240px;
+  height: 320px;
+}
+
+#spider{
+  width: 240px;
+  height: 320px;
+}
+
+#onemile{
+  width: 240px;
+  height: 320px;
+}
+
+main{
+  background-image:"https://mattthemediahunter.home.blog/wp-content/uploads/2019/12/witcher.jpg";
+}
